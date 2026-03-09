@@ -2,14 +2,14 @@
 
 A lightweight, accessible **React** component that allows users to select multiple checkbox from a list. It features dynamic state management and a UI to display selected items in real-time.
 
-## 🚀 Features
+## Features
 
 - **Real-time Selection:** Selected items appear instantly as chips above the list.
 - **Controlled Inputs:** Checkboxes are tied to the component state for UI consistency.
 - **Accessible:** Uses semantic HTML (`<label>`, `<section>`, `id`) for screen reader compatibility.
 - **Functional State Updates:** Uses the functional update pattern in `useState` to prevent race conditions.
 
-## ⚙️ How It Works
+## How It Works
 
 The component operates as a **controlled selection list**. Here is the step-by-step breakdown of the data flow:
 
@@ -43,7 +43,7 @@ React automatically re-renders the component whenever `checkedList` changes:
 - **The Selected Section:** Maps over `checkedList` to render a "chip" for every selected item.
 - **The Checkbox Section:** Maps over `LIST_DATA`. Each input's `checked` prop is determined by `checkedList.includes(item.value)`, ensuring the UI stays in sync with the underlying data.
 
-## 🛠️ Installation & Usage
+## Installation & Usage
 
 Follow these steps to get the project running locally on your machine.
 

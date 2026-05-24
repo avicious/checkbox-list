@@ -2,6 +2,10 @@
 
 A lightweight, accessible **React** component that allows users to select multiple checkbox from a list. It features dynamic state management and a UI to display selected items in real-time.
 
+## Live Demo
+
+**Check out the live version of this project here:** [avicious.github.io/checkbox-list/](https://avicious.github.io/checkbox-list/)
+
 ## Features
 
 - **Real-time Selection:** Selected items appear instantly as chips above the list.
